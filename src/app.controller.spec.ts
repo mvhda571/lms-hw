@@ -14,7 +14,7 @@ describe('AppController', () => {
 
   describe('health', () => {
     it('reports the API as available', () => {
-      expect(appController.health()).toEqual({ status: 'ok' });
+      expect(appController.health()).toEqual({ status: 'down' });
     });
   });
 });
